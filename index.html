@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Muhammadaziz — Creative Frontend Developer</title>
+  <meta name="description" content="Muhammadaziz — yosh frontend dasturchi. Zamonaviy, tez va nafis veb-interfeyslar yarataman." />
+  <meta name="theme-color" content="#07070b" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ==================== PRELOADER ==================== -->
+  <div class="preloader">
+    <div class="preloader__inner">
+      <span class="preloader__mark">M<span>.</span></span>
+      <div class="preloader__bar"><span></span></div>
+    </div>
+  </div>
+
+  <!-- ==================== BACKGROUND VIDEO ==================== -->
+  <div class="bg" aria-hidden="true">
+    <video class="bg__video" autoplay muted loop playsinline preload="auto">
+      <source src="743569984.mp4" type="video/mp4" />
+    </video>
+    <div class="bg__overlay"></div>
+    <div class="bg__glow"></div>
+    <div class="bg__grain"></div>
+  </div>
+
+  <!-- ==================== NAV ==================== -->
+  <header class="nav">
+    <input type="checkbox" id="navToggle" class="nav__check" hidden />
+
+    <a href="#top" class="nav__logo">Muhammad<span>aziz</span></a>
+
+    <nav class="nav__links" aria-label="Asosiy navigatsiya">
+      <a href="#about">Men haqimda</a>
+      <a href="#skills">Ko'nikmalar</a>
+      <a href="#work">Loyihalar</a>
+      <a href="#journey">Yo'lim</a>
+    </nav>
+
+    <a href="#contact" class="nav__cta">Bog'lanish</a>
+
+    <label for="navToggle" class="nav__toggle" aria-label="Menyu">
+      <span></span><span></span>
+    </label>
+  </header>
+
+  <main id="top">
+
+    <!-- ==================== HERO ==================== -->
+    <section class="hero">
+      <div class="hero__inner">
+        <div class="hero__left">
+          <p class="eyebrow reveal">&#9679; Portfolio &mdash; 2026</p>
+
+          <h1 class="hero__title reveal">
+            Men
+            <span class="grad">Muhammadaziz</span>
+            <span class="hero__title-line">Frontend developer.</span>
+          </h1>
+
+          <p class="hero__desc reveal">
+            Nafis, tez va his qilinadigan interfeyslar yarataman. Kod va dizaynni
+            birlashtirib, brauzerda jonlanadigan tajribalar qilaman.
+          </p>
+
+          <div class="hero__actions reveal">
+            <a href="#about" class="btn btn--primary">
+              Men haqimda
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a href="#contact" class="btn btn--glass">Bog'lanish</a>
+          </div>
+
+          <dl class="stats reveal">
+            <div><dt>13</dt><dd>yosh</dd></div>
+            <div><dt>4</dt><dd>oy tajriba</dd></div>
+            <div><dt>&#8734;</dt><dd>qiziqish</dd></div>
+          </dl>
+        </div>
+
+        <div class="hero__right reveal">
+          <div class="orb">
+            <div class="orb__ring"></div>
+            <div class="orb__avatar">
+              <img src="901b8c20-a67c-4200-9043-08493d4be8e8.png" alt="Muhammadaziz" loading="eager" />
+            </div>
+            <span class="orb__badge orb__badge--tl">HTML</span>
+            <span class="orb__badge orb__badge--tr">CSS</span>
+            <span class="orb__badge orb__badge--bl">JS</span>
+            <span class="orb__badge orb__badge--br">Figma</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="hero__scroll" aria-label="Pastga aylantirish">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ==================== MARQUEE ==================== -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>HTML5</span><span>&#10022;</span><span>CSS3</span><span>&#10022;</span>
+        <span>JavaScript</span><span>&#10022;</span><span>Responsive</span><span>&#10022;</span>
+        <span>Git</span><span>&#10022;</span><span>Figma</span><span>&#10022;</span>
+        <span>UI / UX</span><span>&#10022;</span><span>Canvas</span><span>&#10022;</span>
+        <span>HTML5</span><span>&#10022;</span><span>CSS3</span><span>&#10022;</span>
+        <span>JavaScript</span><span>&#10022;</span><span>Responsive</span><span>&#10022;</span>
+        <span>Git</span><span>&#10022;</span><span>Figma</span><span>&#10022;</span>
+        <span>UI / UX</span><span>&#10022;</span><span>Canvas</span><span>&#10022;</span>
+      </div>
+    </div>
+
+    <!-- ==================== ABOUT ==================== -->
+    <section class="section" id="about">
+      <div class="section__head">
+        <p class="eyebrow reveal">Men haqimda</p>
+        <h2 class="section__title reveal">Kichik yosh, <span class="grad">katta maqsad.</span></h2>
+      </div>
+
+      <div class="about">
+        <div class="about__media reveal">
+          <video autoplay muted loop playsinline preload="metadata">
+            <source src="246225819.mp4" type="video/mp4" />
+          </video>
+          <div class="about__media-frame"></div>
+        </div>
+
+        <div class="about__text reveal">
+          <p>
+            Ismim <strong>Muhammadaziz</strong>, 13 yoshdaman. Bir necha oy oldin
+            IT olamiga qadam qo'ydim va shundan beri bu mening eng katta
+            ishtiyoqimga aylandi.
+          </p>
+          <p>
+            Menga biror narsani noldan yaratib, uning jonlanishini ko'rish yoqadi.
+            Har bir xato &mdash; yangi saboq, har bir loyiha &mdash; yangi bosqich.
+          </p>
+
+          <ul class="about__tags">
+            <li>Muammo yechish</li>
+            <li>Dizayn his qilish</li>
+            <li>Detailga e'tibor</li>
+            <li>Tez o'rganish</li>
+          </ul>
+
+          <a href="#contact" class="link-arrow">Birga ishlaymizmi? &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS ==================== -->
+    <section class="section" id="skills">
+      <div class="section__head">
+        <p class="eyebrow reveal">Ko'nikmalar</p>
+        <h2 class="section__title reveal">Men <span class="grad">ishlatadigan</span> vositalar</h2>
+      </div>
+
+      <div class="skills">
+        <article class="skill reveal">
+          <div class="skill__top"><span class="skill__icon">01</span><span class="skill__pct">90%</span></div>
+          <h3>HTML5</h3>
+          <p>Semantik va toza markup, hamma qurilmaga mos tuzilma.</p>
+          <div class="skill__bar"><span style="--fill: 90%"></span></div>
+        </article>
+
+        <article class="skill reveal">
+          <div class="skill__top"><span class="skill__icon">02</span><span class="skill__pct">88%</span></div>
+          <h3>CSS3</h3>
+          <p>Grid, Flexbox, animatsiyalar va responsiv dizayn.</p>
+          <div class="skill__bar"><span style="--fill: 88%"></span></div>
+        </article>
+
+        <article class="skill reveal">
+          <div class="skill__top"><span class="skill__icon">03</span><span class="skill__pct">65%</span></div>
+          <h3>JavaScript</h3>
+          <p>Interaktivlik, DOM va sahifa logikasi.</p>
+          <div class="skill__bar"><span style="--fill: 65%"></span></div>
+        </article>
+
+        <article class="skill reveal">
+          <div class="skill__top"><span class="skill__icon">04</span><span class="skill__pct">70%</span></div>
+          <h3>Figma</h3>
+          <p>Maketni o'qish, prototip va dizaynni kodga o'tkazish.</p>
+          <div class="skill__bar"><span style="--fill: 70%"></span></div>
+        </article>
+
+        <article class="skill reveal">
+          <div class="skill__top"><span class="skill__icon">05</span><span class="skill__pct">75%</span></div>
+          <h3>Git &amp; GitHub</h3>
+          <p>Versiyalash, commit madaniyati va jamoada ishlash.</p>
+          <div class="skill__bar"><span style="--fill: 75%"></span></div>
+        </article>
+
+        <article class="skill reveal">
+          <div class="skill__top"><span class="skill__icon">06</span><span class="skill__pct">40%</span></div>
+          <h3>Kiberxavfsizlik</h3>
+          <p>Ethical hacking asoslari &mdash; hozir o'rganmoqdaman.</p>
+          <div class="skill__bar"><span style="--fill: 40%"></span></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== JOURNEY ==================== -->
+    <section class="section" id="journey">
+      <div class="section__head">
+        <p class="eyebrow reveal">Mening yo'lim</p>
+        <h2 class="section__title reveal">Noldan <span class="grad">shu yergacha</span></h2>
+      </div>
+
+      <ol class="timeline">
+        <li class="reveal">
+          <span class="timeline__dot"></span>
+          <p class="timeline__step">1-oy</p>
+          <h3>Birinchi qadam</h3>
+          <p>Kompyuter qanday ishlashini va internet asoslarini o'rgandim.</p>
+        </li>
+        <li class="reveal">
+          <span class="timeline__dot"></span>
+          <p class="timeline__step">2-oy</p>
+          <h3>HTML &amp; CSS</h3>
+          <p>Birinchi veb-sahifalarimni yaratdim va dizaynni kodga o'girdim.</p>
+        </li>
+        <li class="reveal">
+          <span class="timeline__dot"></span>
+          <p class="timeline__step">3-oy</p>
+          <h3>JavaScript</h3>
+          <p>Sahifalarga jon kiritishni, interaktiv elementlar yasashni boshladim.</p>
+        </li>
+        <li class="reveal">
+          <span class="timeline__dot"></span>
+          <p class="timeline__step">4-oy</p>
+          <h3>O'z loyihalarim</h3>
+          <p>Shu portfolio va yangi veb-sahifalar ustida ishlayapman.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ==================== WORK / PROJECTS ==================== -->
+    <section class="section" id="work">
+      <div class="section__head">
+        <p class="eyebrow reveal">Loyihalar</p>
+        <h2 class="section__title reveal">Men <span class="grad">yaratgan</span> ishlar</h2>
+      </div>
+
+      <div class="work">
+        <article class="project project--wide reveal">
+          <div class="project__media">
+            <video autoplay muted loop playsinline preload="metadata">
+              <source src="341993929.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <div class="project__body">
+            <div class="project__meta">
+              <span>01 &mdash; Veb-sahifa</span>
+              <span>2026</span>
+            </div>
+            <h3>Portfolio sahifasi</h3>
+            <p>
+              O'zimning shaxsiy portfoliom &mdash; video fon, animatsiyalar va
+              to'liq responsiv tuzilma bilan.
+            </p>
+            <ul class="chips">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>Animatsiya</li>
+              <li>Responsive</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project__media project__media--graphic">
+            <span>02</span>
+          </div>
+          <div class="project__body">
+            <div class="project__meta">
+              <span>02 &mdash; Interfeys</span>
+              <span>2026</span>
+            </div>
+            <h3>Landing sahifa</h3>
+            <p>Sodda va tez yuklanadigan landing &mdash; Flexbox va Grid asosida.</p>
+            <ul class="chips">
+              <li>Layout</li>
+              <li>Flexbox</li>
+              <li>Grid</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project__media">
+            <img src="901b8c20-a67c-4200-9043-08493d4be8e8.png" alt="Mini loyiha" loading="lazy" />
+          </div>
+          <div class="project__body">
+            <div class="project__meta">
+              <span>03 &mdash; Mashq</span>
+              <span>2026</span>
+            </div>
+            <h3>UI komponentlar</h3>
+            <p>Karta, tugma va menyu kabi qayta ishlatiladigan bloklar to'plami.</p>
+            <ul class="chips">
+              <li>UI</li>
+              <li>Komponent</li>
+              <li>Dizayn</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT ==================== -->
+    <section class="section section--contact" id="contact">
+      <div class="contact reveal">
+        <p class="eyebrow">Aloqa</p>
+        <h2 class="contact__title">Keling, <span class="grad">gaplashamiz.</span></h2>
+        <p class="contact__desc">
+          Savolingiz bormi yoki birga biror narsa yaratmoqchimisiz? Menga bemalol yozing.
+        </p>
+
+        <a href="mailto:muhammadaziz@example.com" class="contact__mail">muhammadaziz@example.com</a>
+
+        <ul class="contacts">
+          <li>
+            <a href="https://t.me/muhammadaziz" target="_blank" rel="noreferrer">
+              <span class="contacts__label">Telegram</span>
+              <span class="contacts__value">@muhammadaziz</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/muhammadaziz" target="_blank" rel="noreferrer">
+              <span class="contacts__label">GitHub</span>
+              <span class="contacts__value">github.com/muhammadaziz</span>
+            </a>
+          </li>
+          <li>
+            <a href="mailto:muhammadaziz@example.com">
+              <span class="contacts__label">Email</span>
+              <span class="contacts__value">muhammadaziz@example.com</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <span>&copy; 2026 Muhammadaziz</span>
+    <span>HTML va CSS bilan yasalgan</span>
+    <a href="#top">&#8593; Yuqoriga</a>
+  </footer>
+
+</body>
+</html>
